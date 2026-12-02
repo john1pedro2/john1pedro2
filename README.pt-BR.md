@@ -1,36 +1,56 @@
-# Olá, eu sou João Pedro! 👋
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="João Pedro — Desenvolvedor de Software com foco em desenvolvimento web e explorando IA aplicada" />
+</p>
 
-**Desenvolvedor de Software | React • Next.js • TypeScript**
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=15&duration=3200&pause=1300&color=8C8C8C&center=true&vCenter=true&width=520&lines=Desenvolvedor+de+Software;Construindo+para+a+web;Explorando+IA+Aplicada" alt="Desenvolvedor de Software · Construindo para a web · Explorando IA Aplicada" />
+</p>
 
-Sou formado em Ciência da Computação e desenvolvedor de software brasileiro, com foco na criação de aplicações web modernas, escaláveis e intuitivas.
+<p align="center">
+  <a href="https://www.linkedin.com/in/john1pedro2/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:devjoaopedro@outlook.com">E-mail</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/john1pedro2">GitHub</a>
+</p>
 
-Atualmente, trabalho com desenvolvimento frontend e continuo aprimorando meus conhecimentos em tecnologias backend e engenharia de software.
+---
 
-### 🛠️ Tecnologias
+<p align="right">
+  <a href="./README.md">🇺🇸 EN</a>
+  &nbsp;|&nbsp;
+  <a href="./README.pt-BR.md">🇧🇷 PT</a>
+</p>
 
-**Frontend**
+### Sobre
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+Sou desenvolvedor de software do Brasil, com formação em Ciência da Computação. Gosto de construir aplicações web, trabalhar em diferentes camadas da stack e entender o funcionamento do software além da interface.
 
-**Backend e Bancos de Dados**
+Atualmente estou explorando **Engenharia de IA Aplicada**, incluindo aplicações com LLMs e agentes inteligentes.
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logoColor=white)
+- **Foco:** JavaScript, TypeScript, Node.js e React.
+- **Interesses:** engenharia backend, ferramentas para desenvolvedores e IA aplicada.
+- **Abordagem:** soluções úteis, simples e fáceis de manter.
 
-**Ferramentas**
+### Stack
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,react,nextjs,tailwind,java,postgres,docker,git,github&theme=dark" alt="JavaScript, TypeScript, Node.js, React, Next.js, Tailwind CSS, Java, PostgreSQL, Docker, Git e GitHub" />
+</p>
 
-### 📫 Vamos conversar?
+### Projetos em destaque
 
-[LinkedIn](https://www.linkedin.com/in/john1pedro2/) · [E-mail](mailto:devjoaopedro@outlook.com)
+<!--
+Adicione projetos quando os repositórios estiverem prontos para apresentação.
+Use este formato:
 
-[🇺🇸 English](./README.md) | 🇧🇷 Português
+- **[Nome do projeto](url-do-repositorio)** — uma frase explicando o problema e o que você desenvolveu.
+-->
+
+*Selecionando alguns projetos para apresentar aqui.*
+
+---
+
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Sempre aprendendo. Sempre construindo." />
+</p>

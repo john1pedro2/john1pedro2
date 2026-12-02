@@ -1,34 +1,56 @@
-# Hey, I'm João Pedro 👋
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="João Pedro — Software Developer focused on web development and exploring applied AI" />
+</p>
 
-**Software Developer | React • Next.js • TypeScript**
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=15&duration=3200&pause=1300&color=8C8C8C&center=true&vCenter=true&width=520&lines=Software+Developer;Building+for+the+web;Exploring+Applied+AI" alt="Software Developer · Building for the web · Exploring Applied AI" />
+</p>
 
-I'm a Computer Science graduate and software developer from Brazil, focused on building modern, scalable, and user-friendly web applications.
+<p align="center">
+  <a href="https://www.linkedin.com/in/john1pedro2/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:devjoaopedro@outlook.com">Email</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/john1pedro2">GitHub</a>
+</p>
 
-### 🛠️ Tech Stack
+---
 
-**Frontend**
+<p align="right">
+  <a href="./README.md">🇺🇸 EN</a>
+  &nbsp;|&nbsp;
+  <a href="./README.pt-BR.md">🇧🇷 PT</a>
+</p>
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+### About
 
-**Backend & Databases**
+I'm a software developer from Brazil with a background in Computer Science. I enjoy building web applications, working across the stack, and understanding how software works beyond the interface.
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logoColor=white)
+Currently exploring **Applied AI**, including LLM-powered applications and intelligent agents.
 
-**Tools**
+- **Focus:** JavaScript, TypeScript, Node.js and React.
+- **Interests:** backend engineering, developer tools and applied AI.
+- **Approach:** keep things useful, maintainable and simple.
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+### Stack
 
-### 📫 Let's Connect
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,react,nextjs,tailwind,java,postgres,docker,git,github&theme=dark" alt="JavaScript, TypeScript, Node.js, React, Next.js, Tailwind CSS, Java, PostgreSQL, Docker, Git and GitHub" />
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/john1pedro2/) · [Email](mailto:devjoaopedro@outlook.com)
+### Selected work
 
-🇺🇸 English | [🇧🇷 Português](./README.pt-BR.md)
+<!--
+Add projects when their repositories are ready to showcase.
+Use this format:
+
+- **[Project name](repository-url)** — one sentence describing the problem and what you built.
+-->
+
+*Currently curating a few projects to showcase here.*
+
+---
+
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Always learning. Always building." />
+</p>
